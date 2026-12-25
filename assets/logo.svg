@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-label="MusicDuo logo">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="0" y="0" width="108" height="108" rx="24" ry="24"/>
+    </clipPath>
+
+    <!-- Velvety studio background gradient: deep midnight iris to warm twilight plum -->
+    <linearGradient id="bg-linear" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1938"/>
+      <stop offset="55%" stop-color="#31214F"/>
+      <stop offset="100%" stop-color="#4A2548"/>
+    </linearGradient>
+
+    <!-- Soft top-left lavender glow -->
+    <radialGradient id="glow-lavender" cx="22" cy="20" r="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A8BFF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#9A8BFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft bottom-right coral-peach glow -->
+    <radialGradient id="glow-coral" cx="88" cy="88" r="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8E88" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FF8E88" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Main luminous twin-note gradient -->
+    <linearGradient id="note-fill" x1="30" y1="28" x2="72" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F4ECFF"/>
+      <stop offset="100%" stop-color="#FFDFDC"/>
+    </linearGradient>
+
+    <!-- Acoustic echo pulse bar gradient -->
+    <linearGradient id="pulse-fill" x1="78" y1="43" x2="78" y2="59" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B8AEFF"/>
+      <stop offset="100%" stop-color="#FFA39E"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bg-linear)"/>
+    <rect x="0" y="0" width="108" height="108" fill="url(#glow-lavender)"/>
+    <rect x="0" y="0" width="108" height="108" fill="url(#glow-coral)"/>
+
+    <!-- Sculpted geometric MusicDuo twin-note mark -->
+    <path fill="url(#note-fill)" d="M44,34.5 C44,32.6 45.3,31.0 47.2,30.6 L67.6,26.2 C69.9,25.7 72,27.5 72,29.8 L72,62.5 C72,68.2 67.1,72.8 60.8,72.8 C55.2,72.8 51.0,69.1 51.0,64.2 C51.0,59.3 55.2,55.6 60.8,55.6 C62.6,55.6 64.3,56.0 65.8,56.7 L65.8,37.8 L50.2,41.1 L50.2,68.8 C50.2,74.5 45.3,79.1 39.0,79.1 C33.4,79.1 29.2,75.4 29.2,70.5 C29.2,65.6 33.4,61.9 39.0,61.9 C40.8,61.9 42.5,62.3 44.0,63.0 Z"/>
+
+    <!-- Twin acoustic echo pulse bar -->
+    <path fill="url(#pulse-fill)" d="M77.5,43.5 C79.0,43.5 80.2,44.7 80.2,46.2 L80.2,55.8 C80.2,57.3 79.0,58.5 77.5,58.5 C76.0,58.5 74.8,57.3 74.8,55.8 L74.8,46.2 C74.8,44.7 76.0,43.5 77.5,43.5 Z"/>
+  </g>
+</svg>
